@@ -1,11 +1,11 @@
 
 <!-- ═════════════════════ HEADER ═════════════════════ -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1E40AF,45:2563EB,100:06B6D4&height=220&section=header&text=Bijaya%20Tamang&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=UI%2FUX%20%C2%B7%20Frontend%20Developer%20%C2%B7%20MERN%20Stack&descAlignY=60&descColor=DBEAFE&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1E40AF,45:2563EB,100:06B6D4&height=220&section=header&text=BIJAYA%20TAMANG&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=UI%2FUX%20%C2%B7%20GRAPHIC%20DESIGNER%20%C2%B7%20FRONTEND%20DEVELOPER%20%C2%B7%20MERN%20STACK&descAlignY=60&descColor=DBEAFE&animation=fadeIn"/>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=60A5FA&center=true&vCenter=true&width=650&lines=I+build+interfaces+that+feel+alive.;Clean+engineering+%2B+expressive+design.;Turning+ideas+into+digital+experiences.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=60A5FA&center=true&vCenter=true&width=650&lines=I+Build+Interfaces+That+Feel+Alive.;Clean+Engineering+%2B+Expressive+Design.;Turning+Ideas+Into+Digital+Experiences.)](https://git.io/typing-svg)
 
 <br/>
 
